@@ -1,0 +1,20 @@
+[project]
+name = "circuit-breaker-lib"
+version = "1.0.0"
+description = "Circuit breaker com estados closed/open/half-open para chamadas instaveis"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
